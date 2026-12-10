@@ -3,7 +3,7 @@
  "package": "pygeoif",
  "version": "1.0.0",
  "title": "مكتبة pygeoif للغة APL",
- "description": "مكتبة pygeoif للغة APL. كلمات عربية للغة APL تلف حزمة pygeoif.",
+ "description": "بناء الأشكال الجغرافية القياسية بأسماء عربية: النقاط والخطوط والمجموعات.",
  "entry": "pygeoif_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
